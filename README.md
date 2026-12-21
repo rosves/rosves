@@ -32,3 +32,10 @@ Looking for a fullstack position from February 2027.
     <img src="https://img.shields.io/badge/LinkedIn-ff79c6?style=for-the-badge&logoColor=282a36" />
   </a>
 </p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rosves/rosves/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/rosves/rosves/output/snake-light.svg" alt="Contribution snake" width="100%">
+  </picture>
+</p>
